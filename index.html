@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="my">
+<head>
+    <meta charset="UTF-8">
+    <title>Customer Register Form</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        .container { max-width: 400px; margin: auto; padding: 20px; border: 1px solid #ccc; }
+        input[type=text], input[type=email] { width: 100%; padding: 10px; margin: 8px 0; display: inline-block; border: 1px solid #ccc; box-sizing: border-box; }
+        button { background-color: #04AA6D; color: white; padding: 14px 20px; margin: 8px 0; border: none; cursor: pointer; width: 100%; }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h2> T4B Customer Registration Form</h2>
+        <form action="register.php" method="POST">
+            <label for="name"><b>အမည် (Name)</b></label>
+            <input type="text" placeholder="အမည် ရိုက်ထည့်ပါ" name="name" required>
+
+            <label for="email"><b>အီးမေးလ် (Email)</b></label>
+            <input type="email" placeholder="Email ရိုက်ထည့်ပါ" name="email" required>
+
+            <label for="phone"><b>ဖုန်းနံပါတ် (Phone)</b></label>
+            <input type="text" placeholder="ဖုန်းနံပါတ် ရိုက်ထည့်ပါ" name="phone">
+
+            <button type="submit">မှတ်ပုံတင်ရန် (Submit)</button>
+        </form>
+        
+        <hr>
+        <a href="customer_list.php"><button style="background-color: #007BFF;">Customer စာရင်းကြည့်ရန်</button></a>
+    </div>
+
+</body>
+</html>
